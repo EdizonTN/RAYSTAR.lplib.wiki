@@ -1,9 +1,6 @@
-# Welcome to the wiki!
+## How to add library to the LibrePCB:
 
-
-## How to add library to LibrePCB:
-
-1. Go to Control panel in LibrePCB
+1. Go to Control panel in the LibrePCB
 2. Select "Library Manager"
 
 3. Click "Add a new library"
